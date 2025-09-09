@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sevam\\source\\repos\\Blog_CleanArchitecture.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{275C1F15-A0BF-46EF-AA58-B5AA8DA1A380}|Blog_CleanArchitecture.API\\Blog_CleanArchitecture.API.csproj|c:\\users\\sevam\\source\\repos\\blog_cleanarchitecture.api\\blog_cleanarchitecture.api\\controllers\\blogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{275C1F15-A0BF-46EF-AA58-B5AA8DA1A380}|Blog_CleanArchitecture.API\\Blog_CleanArchitecture.API.csproj|solutionrelative:blog_cleanarchitecture.api\\controllers\\blogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{275C1F15-A0BF-46EF-AA58-B5AA8DA1A380}|Blog_CleanArchitecture.API\\Blog_CleanArchitecture.API.csproj|c:\\users\\sevam\\source\\repos\\blog_cleanarchitecture.api\\blog_cleanarchitecture.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{275C1F15-A0BF-46EF-AA58-B5AA8DA1A380}|Blog_CleanArchitecture.API\\Blog_CleanArchitecture.API.csproj|solutionrelative:blog_cleanarchitecture.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{275C1F15-A0BF-46EF-AA58-B5AA8DA1A380}|Blog_CleanArchitecture.API\\Blog_CleanArchitecture.API.csproj|c:\\users\\sevam\\source\\repos\\blog_cleanarchitecture.api\\blog_cleanarchitecture.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{275C1F15-A0BF-46EF-AA58-B5AA8DA1A380}|Blog_CleanArchitecture.API\\Blog_CleanArchitecture.API.csproj|solutionrelative:blog_cleanarchitecture.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{275C1F15-A0BF-46EF-AA58-B5AA8DA1A380}|Blog_CleanArchitecture.API\\Blog_CleanArchitecture.API.csproj|c:\\users\\sevam\\source\\repos\\blog_cleanarchitecture.api\\blog_cleanarchitecture.api\\blog_cleanarchitecture.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{275C1F15-A0BF-46EF-AA58-B5AA8DA1A380}|Blog_CleanArchitecture.API\\Blog_CleanArchitecture.API.csproj|solutionrelative:blog_cleanarchitecture.api\\blog_cleanarchitecture.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDE24462-2DA6-48B0-8511-5C29EA20FBE9}|Blog_CleanArchitecture.Domain\\Blog_CleanArchitecture.Domain.csproj|c:\\users\\sevam\\source\\repos\\blog_cleanarchitecture.api\\blog_cleanarchitecture.domain\\interface\\iblogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDE24462-2DA6-48B0-8511-5C29EA20FBE9}|Blog_CleanArchitecture.Domain\\Blog_CleanArchitecture.Domain.csproj|solutionrelative:blog_cleanarchitecture.domain\\interface\\iblogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{706726C1-21E2-4255-A593-06FD29F885D9}|Blog_CleanArchitecture.Application\\Blog_CleanArchitecture.Application.csproj|c:\\users\\sevam\\source\\repos\\blog_cleanarchitecture.api\\blog_cleanarchitecture.application\\usecases\\iblogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{706726C1-21E2-4255-A593-06FD29F885D9}|Blog_CleanArchitecture.Application\\Blog_CleanArchitecture.Application.csproj|solutionrelative:blog_cleanarchitecture.application\\usecases\\iblogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3203114-A013-49E6-9337-D6978C7978EA}|Blog_CleanArchitecture.Infrastucture\\Blog_CleanArchitecture.Infrastucture.csproj|c:\\users\\sevam\\source\\repos\\blog_cleanarchitecture.api\\blog_cleanarchitecture.infrastucture\\repositories\\blogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3203114-A013-49E6-9337-D6978C7978EA}|Blog_CleanArchitecture.Infrastucture\\Blog_CleanArchitecture.Infrastucture.csproj|solutionrelative:blog_cleanarchitecture.infrastucture\\repositories\\blogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{275C1F15-A0BF-46EF-AA58-B5AA8DA1A380}|Blog_CleanArchitecture.API\\Blog_CleanArchitecture.API.csproj|c:\\users\\sevam\\source\\repos\\blog_cleanarchitecture.api\\blog_cleanarchitecture.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{275C1F15-A0BF-46EF-AA58-B5AA8DA1A380}|Blog_CleanArchitecture.API\\Blog_CleanArchitecture.API.csproj|solutionrelative:blog_cleanarchitecture.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BlogController.cs",
+              "DocumentMoniker": "C:\\Users\\sevam\\source\\repos\\Blog_CleanArchitecture.API\\Blog_CleanArchitecture.API\\Controllers\\BlogController.cs",
+              "RelativeDocumentMoniker": "Blog_CleanArchitecture.API\\Controllers\\BlogController.cs",
+              "ToolTip": "C:\\Users\\sevam\\source\\repos\\Blog_CleanArchitecture.API\\Blog_CleanArchitecture.API\\Controllers\\BlogController.cs",
+              "RelativeToolTip": "Blog_CleanArchitecture.API\\Controllers\\BlogController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwDMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T04:37:39.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Blog_CleanArchitecture.API.http",
+              "DocumentMoniker": "C:\\Users\\sevam\\source\\repos\\Blog_CleanArchitecture.API\\Blog_CleanArchitecture.API\\Blog_CleanArchitecture.API.http",
+              "RelativeDocumentMoniker": "Blog_CleanArchitecture.API\\Blog_CleanArchitecture.API.http",
+              "ToolTip": "C:\\Users\\sevam\\source\\repos\\Blog_CleanArchitecture.API\\Blog_CleanArchitecture.API\\Blog_CleanArchitecture.API.http",
+              "RelativeToolTip": "Blog_CleanArchitecture.API\\Blog_CleanArchitecture.API.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-09-09T04:31:04.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IBlogRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sevam\\source\\repos\\Blog_CleanArchitecture.API\\Blog_CleanArchitecture.Domain\\Interface\\IBlogRepository.cs",
+              "RelativeDocumentMoniker": "Blog_CleanArchitecture.Domain\\Interface\\IBlogRepository.cs",
+              "ToolTip": "C:\\Users\\sevam\\source\\repos\\Blog_CleanArchitecture.API\\Blog_CleanArchitecture.Domain\\Interface\\IBlogRepository.cs",
+              "RelativeToolTip": "Blog_CleanArchitecture.Domain\\Interface\\IBlogRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T04:22:38.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IBlogService.cs",
+              "DocumentMoniker": "C:\\Users\\sevam\\source\\repos\\Blog_CleanArchitecture.API\\Blog_CleanArchitecture.Application\\UseCases\\IBlogService.cs",
+              "RelativeDocumentMoniker": "Blog_CleanArchitecture.Application\\UseCases\\IBlogService.cs",
+              "ToolTip": "C:\\Users\\sevam\\source\\repos\\Blog_CleanArchitecture.API\\Blog_CleanArchitecture.Application\\UseCases\\IBlogService.cs",
+              "RelativeToolTip": "Blog_CleanArchitecture.Application\\UseCases\\IBlogService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T04:22:31.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BlogRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sevam\\source\\repos\\Blog_CleanArchitecture.API\\Blog_CleanArchitecture.Infrastucture\\Repositories\\BlogRepository.cs",
+              "RelativeDocumentMoniker": "Blog_CleanArchitecture.Infrastucture\\Repositories\\BlogRepository.cs",
+              "ToolTip": "C:\\Users\\sevam\\source\\repos\\Blog_CleanArchitecture.API\\Blog_CleanArchitecture.Infrastucture\\Repositories\\BlogRepository.cs",
+              "RelativeToolTip": "Blog_CleanArchitecture.Infrastucture\\Repositories\\BlogRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T04:22:28.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\sevam\\source\\repos\\Blog_CleanArchitecture.API\\Blog_CleanArchitecture.API\\appsettings.json",
+              "RelativeDocumentMoniker": "Blog_CleanArchitecture.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\sevam\\source\\repos\\Blog_CleanArchitecture.API\\Blog_CleanArchitecture.API\\appsettings.json",
+              "RelativeToolTip": "Blog_CleanArchitecture.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-09T04:17:09.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\sevam\\source\\repos\\Blog_CleanArchitecture.API\\Blog_CleanArchitecture.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Blog_CleanArchitecture.API\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\sevam\\source\\repos\\Blog_CleanArchitecture.API\\Blog_CleanArchitecture.API\\appsettings.Development.json",
+              "RelativeToolTip": "Blog_CleanArchitecture.API\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-09T04:17:00.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sevam\\source\\repos\\Blog_CleanArchitecture.API\\Blog_CleanArchitecture.API\\Program.cs",
+              "RelativeDocumentMoniker": "Blog_CleanArchitecture.API\\Program.cs",
+              "ToolTip": "C:\\Users\\sevam\\source\\repos\\Blog_CleanArchitecture.API\\Blog_CleanArchitecture.API\\Program.cs",
+              "RelativeToolTip": "Blog_CleanArchitecture.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T03:34:34.576Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+C:\Users\sevam\source\repos\Blog_CleanArchitecture.API\Blog_CleanArchitecture.Domain\bin\Debug\net8.0\Blog_CleanArchitecture.Domain.deps.json
+C:\Users\sevam\source\repos\Blog_CleanArchitecture.API\Blog_CleanArchitecture.Domain\bin\Debug\net8.0\Blog_CleanArchitecture.Domain.runtimeconfig.json
+C:\Users\sevam\source\repos\Blog_CleanArchitecture.API\Blog_CleanArchitecture.Domain\bin\Debug\net8.0\Blog_CleanArchitecture.Domain.dll
+C:\Users\sevam\source\repos\Blog_CleanArchitecture.API\Blog_CleanArchitecture.Domain\bin\Debug\net8.0\Blog_CleanArchitecture.Domain.pdb
+C:\Users\sevam\source\repos\Blog_CleanArchitecture.API\Blog_CleanArchitecture.Domain\obj\Debug\net8.0\Blog_CleanArchitecture.Domain.csproj.AssemblyReference.cache
+C:\Users\sevam\source\repos\Blog_CleanArchitecture.API\Blog_CleanArchitecture.Domain\obj\Debug\net8.0\Blog_CleanArchitecture.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sevam\source\repos\Blog_CleanArchitecture.API\Blog_CleanArchitecture.Domain\obj\Debug\net8.0\Blog_CleanArchitecture.Domain.AssemblyInfoInputs.cache
+C:\Users\sevam\source\repos\Blog_CleanArchitecture.API\Blog_CleanArchitecture.Domain\obj\Debug\net8.0\Blog_CleanArchitecture.Domain.AssemblyInfo.cs
+C:\Users\sevam\source\repos\Blog_CleanArchitecture.API\Blog_CleanArchitecture.Domain\obj\Debug\net8.0\Blog_CleanArchitecture.Domain.csproj.CoreCompileInputs.cache
+C:\Users\sevam\source\repos\Blog_CleanArchitecture.API\Blog_CleanArchitecture.Domain\obj\Debug\net8.0\Blog_CleanArchitecture.Domain.dll
+C:\Users\sevam\source\repos\Blog_CleanArchitecture.API\Blog_CleanArchitecture.Domain\obj\Debug\net8.0\refint\Blog_CleanArchitecture.Domain.dll
+C:\Users\sevam\source\repos\Blog_CleanArchitecture.API\Blog_CleanArchitecture.Domain\obj\Debug\net8.0\Blog_CleanArchitecture.Domain.pdb
+C:\Users\sevam\source\repos\Blog_CleanArchitecture.API\Blog_CleanArchitecture.Domain\obj\Debug\net8.0\Blog_CleanArchitecture.Domain.genruntimeconfig.cache
+C:\Users\sevam\source\repos\Blog_CleanArchitecture.API\Blog_CleanArchitecture.Domain\obj\Debug\net8.0\ref\Blog_CleanArchitecture.Domain.dll

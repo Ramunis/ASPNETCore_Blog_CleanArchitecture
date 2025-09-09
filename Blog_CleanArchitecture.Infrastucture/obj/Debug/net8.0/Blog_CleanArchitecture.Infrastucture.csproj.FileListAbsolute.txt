@@ -1,0 +1,17 @@
+C:\Users\sevam\source\repos\Blog_CleanArchitecture.API\Blog_CleanArchitecture.Infrastucture\bin\Debug\net8.0\Blog_CleanArchitecture.Infrastucture.deps.json
+C:\Users\sevam\source\repos\Blog_CleanArchitecture.API\Blog_CleanArchitecture.Infrastucture\bin\Debug\net8.0\Blog_CleanArchitecture.Infrastucture.runtimeconfig.json
+C:\Users\sevam\source\repos\Blog_CleanArchitecture.API\Blog_CleanArchitecture.Infrastucture\bin\Debug\net8.0\Blog_CleanArchitecture.Infrastucture.dll
+C:\Users\sevam\source\repos\Blog_CleanArchitecture.API\Blog_CleanArchitecture.Infrastucture\bin\Debug\net8.0\Blog_CleanArchitecture.Infrastucture.pdb
+C:\Users\sevam\source\repos\Blog_CleanArchitecture.API\Blog_CleanArchitecture.Infrastucture\bin\Debug\net8.0\Blog_CleanArchitecture.Domain.dll
+C:\Users\sevam\source\repos\Blog_CleanArchitecture.API\Blog_CleanArchitecture.Infrastucture\bin\Debug\net8.0\Blog_CleanArchitecture.Domain.pdb
+C:\Users\sevam\source\repos\Blog_CleanArchitecture.API\Blog_CleanArchitecture.Infrastucture\obj\Debug\net8.0\Blog_CleanArchitecture.Infrastucture.csproj.AssemblyReference.cache
+C:\Users\sevam\source\repos\Blog_CleanArchitecture.API\Blog_CleanArchitecture.Infrastucture\obj\Debug\net8.0\Blog_CleanArchitecture.Infrastucture.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sevam\source\repos\Blog_CleanArchitecture.API\Blog_CleanArchitecture.Infrastucture\obj\Debug\net8.0\Blog_CleanArchitecture.Infrastucture.AssemblyInfoInputs.cache
+C:\Users\sevam\source\repos\Blog_CleanArchitecture.API\Blog_CleanArchitecture.Infrastucture\obj\Debug\net8.0\Blog_CleanArchitecture.Infrastucture.AssemblyInfo.cs
+C:\Users\sevam\source\repos\Blog_CleanArchitecture.API\Blog_CleanArchitecture.Infrastucture\obj\Debug\net8.0\Blog_CleanArchitecture.Infrastucture.csproj.CoreCompileInputs.cache
+C:\Users\sevam\source\repos\Blog_CleanArchitecture.API\Blog_CleanArchitecture.Infrastucture\obj\Debug\net8.0\Blog_Cle.5A11BB65.Up2Date
+C:\Users\sevam\source\repos\Blog_CleanArchitecture.API\Blog_CleanArchitecture.Infrastucture\obj\Debug\net8.0\Blog_CleanArchitecture.Infrastucture.dll
+C:\Users\sevam\source\repos\Blog_CleanArchitecture.API\Blog_CleanArchitecture.Infrastucture\obj\Debug\net8.0\refint\Blog_CleanArchitecture.Infrastucture.dll
+C:\Users\sevam\source\repos\Blog_CleanArchitecture.API\Blog_CleanArchitecture.Infrastucture\obj\Debug\net8.0\Blog_CleanArchitecture.Infrastucture.pdb
+C:\Users\sevam\source\repos\Blog_CleanArchitecture.API\Blog_CleanArchitecture.Infrastucture\obj\Debug\net8.0\Blog_CleanArchitecture.Infrastucture.genruntimeconfig.cache
+C:\Users\sevam\source\repos\Blog_CleanArchitecture.API\Blog_CleanArchitecture.Infrastucture\obj\Debug\net8.0\ref\Blog_CleanArchitecture.Infrastucture.dll
